@@ -1,0 +1,283 @@
+.iris-tutorials {
+    --brand-dark-teal: #14755C;
+    --brand-teal: #109B78;
+    --brand-gold: #DCAC43;
+    --cta-burnt-orange: #D1661F;
+    --cta-olive-green: #637215;
+    --neutral-dark-gray: #393D3D;
+    --neutral-light-gray: #929294;
+    --neutral-cream: #F7D77F;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 10px 50px 25px 50px;
+    color: var(--neutral-dark-gray);
+}
+
+.iris-tutorials-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.iris-tutorials-title {
+    margin-bottom: 16px;
+    color: var(--brand-dark-teal);
+}
+
+.iris-tutorials-top-text,
+.iris-tutorials-bottom-text {
+    max-width: 860px;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: var(--neutral-dark-gray);
+}
+
+.iris-tutorials-top-text p:last-child,
+.iris-tutorials-bottom-text p:last-child {
+    margin-bottom: 0;
+}
+
+.iris-tutorials-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.iris-tutorial-card {
+    display: flex;
+    flex-direction: column;
+    background: #fffdf6;
+    border: 1px solid var(--neutral-light-gray);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(20, 117, 92, 0.12);
+}
+
+.iris-tutorial-card-body {
+    padding-bottom: 30px;
+}
+
+.iris-tutorial-card-title {
+    margin-bottom: 12px;
+    color: var(--brand-dark-teal);
+}
+
+.iris-tutorial-card-summary {
+    line-height: 1.5;
+    margin-bottom: 0;
+    color: var(--neutral-dark-gray);
+}
+
+.iris-tutorial-card-summary p:last-child {
+    margin-bottom: 0;
+}
+
+.iris-tutorial-card-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 30px;
+}
+
+.iris-tutorial-category {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--neutral-cream);
+    color: var(--brand-dark-teal);
+    border: 1px solid var(--neutral-light-gray);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.iris-tutorial-video {
+    margin-top: auto;
+    padding-top: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--brand-dark-teal);
+    aspect-ratio: 16 / 9;
+}
+
+.iris-tutorial-video iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.iris-tutorial-link {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 0;
+    color: var(--brand-teal);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.iris-tutorial-link:hover {
+    color: var(--brand-dark-teal);
+    text-decoration: underline;
+}
+
+.iris-tutorials-loading,
+.iris-tutorials-error,
+.iris-tutorials-empty {
+    text-align: center;
+    color: var(--neutral-dark-gray);
+}
+
+.iris-tutorials-error {
+    color: var(--cta-burnt-orange);
+}
+
+.iris-tutorials-faq {
+    margin: 80px 0 28px;
+}
+
+.iris-tutorials-faq-title {
+    text-align: center;
+    margin-bottom: 16px;
+    color: var(--brand-dark-teal);
+}
+
+.iris-tutorials-faq-text {
+    background: var(--neutral-cream);
+    border: 1px solid var(--neutral-light-gray);
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: var(--neutral-dark-gray);
+}
+
+.iris-tutorials-faq-text p:last-child {
+    margin-bottom: 0;
+}
+
+.iris-tutorials-faq-body {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.iris-tutorials-faq-theme-list {
+    background: var(--neutral-cream);
+    border: 1px solid var(--neutral-light-gray);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.iris-tutorials-faq-theme-item {
+    padding: 14px 16px;
+    background: transparent;
+    border: none;
+    text-align: left;
+    font-weight: 600;
+    color: var(--neutral-dark-gray);
+    cursor: pointer;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.iris-tutorials-faq-theme-item:last-child {
+    border-bottom: none;
+}
+
+.iris-tutorials-faq-theme-item.active,
+.iris-tutorials-faq-theme-item:hover {
+    background: var(--brand-gold);
+    color: var(--neutral-dark-gray);
+}
+
+.iris-tutorials-faq-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.iris-tutorials-faq-accordion-item {
+    border: 1px solid var(--neutral-light-gray);
+    border-radius: 6px;
+    background: #fffdf6;
+    overflow: hidden;
+}
+
+.iris-tutorials-faq-accordion-header {
+    width: 100%;
+    background: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 16px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+}
+
+.iris-tutorials-faq-question {
+    margin: 0;
+}
+
+.iris-tutorials-faq-icon {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--brand-dark-teal);
+    line-height: 1;
+}
+
+.iris-tutorials-faq-answer {
+    padding: 0 16px 14px;
+    line-height: 1.6;
+    color: var(--neutral-dark-gray);
+}
+
+.iris-tutorials-faq-answer p:last-child {
+    margin-bottom: 0;
+}
+
+.iris-tutorials-bottom-area {
+    margin-top: 80px;
+}
+
+@media (max-width: 991px) {
+    .iris-tutorials {
+        padding: 10px 16px 25px 16px;
+    }
+
+    .iris-tutorials-list {
+        grid-template-columns: 1fr;
+    }
+
+    .iris-tutorials-faq-body {
+        grid-template-columns: 1fr;
+    }
+
+    .iris-tutorials-faq-theme-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .iris-tutorials-faq-theme-item {
+        border-bottom: none;
+        border-right: 1px solid rgba(0, 0, 0, 0.08);
+        flex: 1 1 50%;
+    }
+
+    .iris-tutorials-faq-theme-item:nth-child(2n) {
+        border-right: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .iris-tutorials-faq-theme-item {
+        flex: 1 1 100%;
+        border-right: none;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+}

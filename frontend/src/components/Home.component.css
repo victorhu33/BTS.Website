@@ -1,0 +1,23 @@
+.home-area {
+    /*max-width: 1280px;*/
+    background: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.home-news-bordered {
+    border-left: 4px solid #929294;
+    border-right: 4px solid #929294;
+}
+
+.home-news-left-bordered {
+    border-left: 4px solid #929294;
+}
+
+
+@media (max-width: 991px) {
+    .home-news-bordered {
+        border-left: none;
+        border-right: none;
+    }
+}
